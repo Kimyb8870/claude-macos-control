@@ -1,0 +1,10 @@
+{
+  "name": "macos-control",
+  "description": "Control macOS with Claude Code using osascript patterns and CDP (Chrome DevTools Protocol). Volume, dark mode, app control, browser tabs, notifications, network, and Chromium-based app automation.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Kimyb8870"
+  },
+  "repository": "https://github.com/Kimyb8870/claude-macos-control",
+  "license": "MIT"
+}

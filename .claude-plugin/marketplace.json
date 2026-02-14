@@ -1,0 +1,16 @@
+{
+  "name": "claude-macos-control",
+  "owner": {
+    "name": "Kimyb8870"
+  },
+  "metadata": {
+    "description": "macOS control skill for Claude Code - osascript + CDP patterns"
+  },
+  "plugins": [
+    {
+      "name": "macos-control",
+      "source": ".",
+      "description": "Control macOS with Claude Code using osascript patterns and CDP"
+    }
+  ]
+}
