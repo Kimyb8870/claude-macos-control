@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "macos-control",
-      "source": ".",
+      "source": "./plugins/macos-control",
       "description": "Control macOS with Claude Code using osascript patterns and CDP"
     }
   ]
