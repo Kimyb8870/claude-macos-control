@@ -2,7 +2,7 @@
 
 Control your Mac with Claude Code using natural language.
 
-"Turn on dark mode", "Set volume to 30", "What song is playing?", "Open Google in Safari" — just say it.
+"Turn on dark mode", "Set volume to 30", "Open Google in Chrome", "What apps are running?" — just say it.
 
 ## What's inside
 
@@ -30,7 +30,7 @@ In Claude Code:
 
 ### Option 2: Manual
 
-Copy `skills/macos-control/SKILL.md` to:
+Copy `plugins/macos-control/skills/macos-control/SKILL.md` to:
 
 ```
 ~/.claude/skills/macos-control/SKILL.md
@@ -41,13 +41,12 @@ Copy `skills/macos-control/SKILL.md` to:
 Just talk to Claude Code naturally:
 
 ```
-"Set volume to 50"
 "Turn on dark mode"
-"What's playing on Spotify?"
-"Open google.com in Safari"
-"What's on my calendar today?"
+"Set volume to 50"
+"Open google.com in Chrome"
+"Open the Downloads folder"
 "Show a notification when the build finishes"
-"What Wi-Fi am I connected to?"
+"What apps are running right now?"
 ```
 
 ### CDP (Chromium apps)
